@@ -1,0 +1,72 @@
+body{
+    
+background: url("../imagenes/fondo.png");
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+
+}
+
+a{
+  font-size: 30px; 
+  text-align: none; 
+  margin: 20px;
+  background: #cdb1df;
+  padding: 15px;
+  display: inline-block;
+  color: #5edac9;
+  box-shadow: 8px 8px 8px #7F09C8;
+
+}
+a:hover{
+    box-shadow:  4px 4px 4px #ad9db8;
+    background: #87c5bd;
+    color: #7E63F8;
+}
+a :active{
+box-shadow:none;
+background: #83dace;
+color: #141414;
+
+
+}
+
+div{
+    width: 75%;
+    background: #C7BBFC;
+    margin: 35px;
+    padding: 15px;
+    border: 5px solid #141414;
+}
+
+
+h1{
+    color:#A38FFA;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+}
+h2{
+    color:#C7BBFC;
+    font-size: 35px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h3{
+    color: #7E63F8;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+    color:#7F09C8;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+img{
+width: 350px;
+height: 250px;
+margin: 20px;
+align-items: center;
+border-radius: 35px;
+border: 15px double #DB8FFA;
+}
+
+
